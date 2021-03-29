@@ -56,7 +56,8 @@
 | taskId      | integer   | not null, foreign key |
 | body        | text      | not null              |
 | pending     | boolean   | not null              |
-| chosen      | boolean   | not null                      |
+| chosen      | boolean   | not null              |
+| completed   | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
