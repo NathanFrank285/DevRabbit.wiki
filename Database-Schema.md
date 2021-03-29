@@ -9,7 +9,7 @@
 | username       | string      | not null, unique      |
 | email          | string      | not null, unique      |
 | hashedPassword | varbinary   | not null              |
-| isExpert       | boolean     | not mull              |
+| isExpert       | boolean     | not null              |
 | imageUrl       | text        |                       |
 | biography      | string      |                       |
 | created_at     | datetime    | not null              |
