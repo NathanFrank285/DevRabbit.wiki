@@ -5,71 +5,59 @@
 | column name    | data type   | details               |
 | -------------- | ----------- | --------------------- |
 | id             | integer     | not null, primary key |
-| name           | string      |                       |
+| fullname       | string      |                       |
 | username       | string      | not null, unique      |
 | email          | string      | not null, unique      |
 | hashedPassword | varbinary   | not null              |
+| isExpert       | boolean     | not mull              |
+| imageUrl       | text        |                       |
 | biography      | string      |                       |
 | avatarUrl      | text. (url) |                       |
 | created_at     | datetime    | not null              |
 | updated-at     | datetime    | not null              |
 
 
-## `comments`
+## `tasks`
+
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | integer   | not null, primary key |
+| title          | string    | not null              |
+| body           | text      | not null              |
+| userId         | integer   | not null, foreign key |
+| requestedTime* | integer   | not null, foreign key |
+| price          | integer   | not null              |
+| created_at     | datetime  | not null              |
+| updated-at     | datetime  | not null              |
+*time is in 15 minute intervals
+
+
+## `Reviews`
+
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | integer   | not null, primary key |
+| reviewerId     | integer   | not null, foreign key |
+| reviewedId     | integer   | not null, foreign key |
+| isExpertReview | boolean   | not null              |
+| title          | string    |                       |
+| body           | text      | not null              |
+| taskId         | integer   | not null, foreign key |
+| created_at     | datetime  | not null              |
+| updated-at     | datetime  | not null              |
+
+
+## `Applied Tasks`
 
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
+| expertId    | integer   | not null, foreign key |
+| taskId      | integer   | not null, foreign key |
 | body        | text      | not null              |
-| userId      | integer   | not null, foreign key |
-| storyId     | integer   | not null, foreign key |
+| pending     | boolean   | not null              |
+| chosen      | boolean   | not null                      |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
-* `userId` references `users` table
-* `storyId` references `story` table
-
-## `stories`
-
-| column name | data type   | details               |
-| ----------- | ----------- | --------------------- |
-| id          | integer     | not null, primary key |
-| title       | varchar(50) | not null              |
-| body        | string      | not null              |
-| hook        | varchar(50) | not null              |
-| picture     | text(url)   |                       |
-| userId      | integer     | not null, foreign key |
-| created_at  | datetime    | not null              |
-| updated-at  | datetime    | not null              |
-
-* `userId` references `users` table
-
-## `likes`
-
-| column name | data type | details                             |
-| ----------- | --------- | ----------------------------------- |
-| id          | integer   | not null, primary key               |
-| userId      | integer   | not null, foreign key               |
-| likeableId  | integer   |                                     |
-| likeableType| string    |                                     |
-| created_at  | datetime  | not null                            |
-| updated-at  | datetime  | not null                            |
-|             |           |                                     |
-
-* composite unique with likeableType, likeableId, and userId
-* `userId` references `users` table
-
-
-## `follows`
-
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | integer   | not null, primary key |
-| userId      | integer   | not null, foreign key |
-| followerId  | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
-
-* `userId` references `users` table
-* `followerId` references `users` table
-* `userId` cannot equal `followerId`
+* composite unique with expertId and taskId
