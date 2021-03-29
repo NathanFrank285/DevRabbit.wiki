@@ -1,15 +1,11 @@
 ### Features
-1. Users and experts can create profiles 
+1. Users can create profiles, to show up in searches as an expert, a user time range availability on their profile
 
-2. User posts a task, and the user can then choose which expert to use for the task based on who
+2. User searches for a developer of a specific language/website type, date range when they need it completed, and then user can pick which expert to use based on reviews/criteria
 
-3. Experts can search for user posts, offer their services with a message about how they can help, their availability, and submit to the user
+3. When a user picks an expert, their video chat details are shared
 
-4. If expert is chosen for the given task, the user's video link is shared with expert to complete task
-
-5. Users can leave reviews of experts and experts can leave reviews of users, after services rendered
-
-
+4. Users can leave reviews of experts and experts can leave reviews of users, after services rendered
 
 ### Bonus
 6. Messaging/connection via zoom account at time of meeting etc.
