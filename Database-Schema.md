@@ -23,6 +23,7 @@
 | title          | string    | not null              |
 | body           | text      | not null              |
 | userId         | integer   | not null, foreign key |
+| videoLink      | text      | not null              |
 | requestedTime* | integer   | not null, foreign key |
 | timesAvailable | timeStamp | not null              |
 | price          | integer   | not null              |
@@ -39,7 +40,6 @@
 | id             | integer   | not null, primary key |
 | reviewerId     | integer   | not null, foreign key |
 | reviewedId     | integer   | not null, foreign key |
-| isExpertReview | boolean   | not null              |
 | title          | string    |                       |
 | body           | text      | not null              |
 | taskId         | integer   | not null, foreign key |
@@ -54,10 +54,9 @@
 | id          | integer   | not null, primary key |
 | expertId    | integer   | not null, foreign key |
 | taskId      | integer   | not null, foreign key |
-| body        | text      | not null              |
+| message     | text      | not null              |
 | pending     | boolean   | not null              |
 | chosen      | boolean   | not null              |
-| videoLink   | string    | not null              |
 | completed   | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
