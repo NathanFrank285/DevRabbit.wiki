@@ -26,6 +26,7 @@
 | body           | text      | not null              |
 | userId         | integer   | not null, foreign key |
 | requestedTime* | integer   | not null, foreign key |
+| timesAvailable | timeStamp | not null              |
 | price          | integer   | not null              |
 | created_at     | datetime  | not null              |
 | updated-at     | datetime  | not null              |
@@ -57,6 +58,7 @@
 | body        | text      | not null              |
 | pending     | boolean   | not null              |
 | chosen      | boolean   | not null              |
+| videoLink   | string    | not null              |
 | completed   | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
