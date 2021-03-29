@@ -7,7 +7,8 @@
 
 4. Users can leave reviews of experts and experts can leave reviews of users, after services rendered
 
-### Bonus
 5. Users and experts can create profiles 
+
+### Bonus
 6. Messaging/connection via zoom account at time of meeting etc.
-7. Bookmark tasks
+7. integrate a calendar api for scheduling
