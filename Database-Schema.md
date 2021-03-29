@@ -21,20 +21,18 @@
 
 ## `Tasks`
 
-| column name    | data type | details               |
-| -------------- | --------- | --------------------- |
-| id             | integer   | not null, primary key |
-| title          | string    | not null              |
-| body           | text      | not null              |
-| userId         | integer   | not null, foreign key |
-| videoLink      | text      | not null              |
-| requestedTime* | integer   | not null, foreign key |
-| timesAvailable | timeRange | not null              |
-| price          | integer   | not null              |
-| created_at     | datetime  | not null              |
-| updated-at     | datetime  | not null              |
-
-*time is in 15 minute intervals
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| title       | string    | not null              |
+| body        | text      | not null              |
+| userId      | integer   | not null, foreign key |
+| videoLink   | text      | not null              |
+| startTime   | date      | not null              |
+| endTime     | date      | not null              |
+| price       | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
 
 
 ## `Reviews`
@@ -64,5 +62,3 @@
 | completed   | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
-
-* composite unique with expertId and taskId
