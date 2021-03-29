@@ -12,7 +12,6 @@
 | isExpert       | boolean     | not mull              |
 | imageUrl       | text        |                       |
 | biography      | string      |                       |
-| avatarUrl      | text. (url) |                       |
 | created_at     | datetime    | not null              |
 | updated-at     | datetime    | not null              |
 
