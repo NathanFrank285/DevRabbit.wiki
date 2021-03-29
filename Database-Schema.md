@@ -1,7 +1,7 @@
 # **Database Schema**
 
 
-## `users`
+## `Users`
 
 | column name      | data type   | details               |
 | ---------------- | ----------- | --------------------- |
@@ -19,7 +19,7 @@
 | updated-at       | datetime    | not null              |
 
 
-## `tasks`
+## `Tasks`
 
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
