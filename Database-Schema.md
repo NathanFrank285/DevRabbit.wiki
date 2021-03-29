@@ -12,7 +12,7 @@
 | hashedPassword   | varbinary   | not null              |
 | biography        | string      |                       |
 | hourlyRate       | integer     |                       |
-| specialties      | array(text) |                       |
+| specialties      | string      |                       |
 | videoLink        | text        | not null              |
 | created_at       | datetime    | not null              |
 | updated-at       | datetime    | not null              |
@@ -41,6 +41,8 @@
 | developerId | integer   | not null, foreign key |
 | taskId      | integer   | not null, foreign key |
 | message     | text      | not null              |
+| startTime   | datetime  | not null              |
+| endTime     | datetime  | not null              |
 | pending     | boolean   | not null              |
 | completed   | boolean   | not null              |
 | created_at  | datetime  | not null              |
