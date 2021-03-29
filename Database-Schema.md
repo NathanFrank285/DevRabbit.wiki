@@ -39,7 +39,6 @@
 | id          | integer   | not null, primary key |
 | clientId    | integer   | not null, foreign key |
 | developerId | integer   | not null, foreign key |
-| taskId      | integer   | not null, foreign key |
 | message     | text      | not null              |
 | startTime   | datetime  | not null              |
 | endTime     | datetime  | not null              |
