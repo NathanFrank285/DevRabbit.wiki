@@ -14,6 +14,7 @@
 | created_at     | datetime    | not null              |
 | updated-at     | datetime    | not null              |
 
+reservations table reserve that user, hire table, two review table (one for users and experts review)
 
 ## `tasks`
 
@@ -25,7 +26,7 @@
 | userId         | integer   | not null, foreign key |
 | videoLink      | text      | not null              |
 | requestedTime* | integer   | not null, foreign key |
-| timesAvailable | timeStamp | not null              |
+| timesAvailable | timeRange | not null              |
 | price          | integer   | not null              |
 | created_at     | datetime  | not null              |
 | updated-at     | datetime  | not null              |
