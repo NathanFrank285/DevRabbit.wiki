@@ -10,7 +10,6 @@
 | email          | string      | not null, unique      |
 | hashedPassword | varbinary   | not null              |
 | isExpert       | boolean     | not null              |
-| imageUrl       | text        |                       |
 | biography      | string      |                       |
 | created_at     | datetime    | not null              |
 | updated-at     | datetime    | not null              |
