@@ -10,29 +10,12 @@
 | username         | string      | not null, unique      |
 | email            | string      | not null, unique      |
 | hashedPassword   | varbinary   | not null              |
-| startAvailability| datetime    |                       |
-| endAvailability  | datetime    |                       |
 | biography        | string      |                       |
 | hourlyRate       | integer     |                       |
 | specialties      | array(text) |                       |
+| videoLink        | text        | not null              |
 | created_at       | datetime    | not null              |
 | updated-at       | datetime    | not null              |
-
-
-## `Tasks`
-
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| body        | text      | not null              |
-| userId      | integer   | not null, foreign key |
-| videoLink   | text      | not null              |
-| startTime   | date      | not null              |
-| endTime     | date      | not null              |
-| price       | integer   | not null              |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
 
 
 ## `Reviews`
@@ -41,7 +24,7 @@
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | clientId    | integer   | not null, foreign key |
-| developerId  | integer   | not null, foreign key |
+| developerId | integer   | not null, foreign key |
 | title       | string    |                       |
 | body        | text      | not null              |
 | taskId      | integer   | not null, foreign key |
@@ -62,3 +45,12 @@
 | completed   | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
+
+
+## `Availability Table`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| startTime   | date      | not null              |
+| endTime     | date      | not null              |
