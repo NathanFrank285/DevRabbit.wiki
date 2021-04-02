@@ -1,7 +1,7 @@
 ### Features
-1. Users can create profiles, to show up in searches as an expert, a user time range availability on their profile
+1. User searches for a developer of a specific language/website type, date range when they need it completed
 
-2. User searches for a developer of a specific language/website type, date range when they need it completed, and then user can pick which expert to use based on reviews/criteria
+2. Then user can pick which expert to use based on reviews/criteria
 
 3. When a user picks an expert, their video chat details are shared
 
@@ -10,3 +10,4 @@
 ### Bonus
 6. Messaging/connection via zoom account at time of meeting etc.
 7. integrate a calendar api for scheduling
+8. Users/experts can create profiles
